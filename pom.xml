@@ -25,7 +25,7 @@
 
         <!-- Java / Build -->
         <maven.compiler.release>25</maven.compiler.release>
-        <maven.compiler.plugin.version>3.13.0</maven.compiler.plugin.version>
+        <maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
         <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
     </properties>
 
