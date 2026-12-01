@@ -5,5 +5,7 @@ set shell := ["powershell.exe", "-NoLogo", "-Command"]
 
 run:
     mvn compile
-    java -cp target/classes ci553.happyshop.systemSetup.SetOrderFileSystem
+    mvn javafx:run
+
+db:
     mvn exec:java -Dexec.mainClass="ci553.happyshop.systemSetup.SetDatabase"
